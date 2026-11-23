@@ -20,6 +20,16 @@
  ],
  "gallery": [
   {
+   "file": "amr-gas-magnetic.webp",
+   "alt": "Gas meter AMR device — magnetic version",
+   "label": "Magnetic AMR"
+  },
+  {
+   "file": "amr-gas-inductive.webp",
+   "alt": "Gas meter AMR device — inductive version",
+   "label": "Inductive AMR"
+  },
+  {
    "file": "amr-gas-device.jpg",
    "alt": "Nebulae Gas Meter AMR device with its pulse sensor cable",
    "label": "AMR device"

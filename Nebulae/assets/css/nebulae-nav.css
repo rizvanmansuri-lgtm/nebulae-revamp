@@ -2604,3 +2604,9 @@ nav#atlNav {
 .atl-prod-card,.atl-mega__list a,.atl-nav__link{transition:background-color .25s ease,color .25s ease,border-color .25s ease,box-shadow .25s ease,transform .25s ease}
 .atl-prod-panel__body{animation-duration:.3s;animation-timing-function:cubic-bezier(.22,1,.36,1)}
 @media (prefers-reduced-motion:reduce){.atl-mega,.atl-prod-panel__body{transition:none !important;animation:none !important}}
+
+/* Team icon set in menus (assets/images/menu) */
+.atl-mega__col-icon{background:#f3f4fb !important;border:1px solid rgba(15,23,42,.06)}
+.atl-mega__col-icon img{width:28px;height:28px;padding:0 !important;object-fit:contain;display:block}
+.atl-prod-card__icon{background:#fff !important;border:1px solid rgba(15,23,42,.08);width:42px;height:42px}
+.atl-prod-card__icon img{width:34px;height:34px;padding:0 !important;object-fit:contain;display:block}

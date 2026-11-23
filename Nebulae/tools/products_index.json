@@ -32,7 +32,7 @@
   "type_label": "AMR Node",
   "proto_key": "lora",
   "proto_label": "LoRaWAN · Sigfox",
-  "image": "assets/images/products/amr-gas-device.jpg",
+  "image": "assets/images/products/amr-gas-magnetic.webp",
   "tagline": "Battery-powered LoRaWAN gas-meter AMR with built-in pulse detection, tamper alerts and 5+ year battery life."
  },
  {

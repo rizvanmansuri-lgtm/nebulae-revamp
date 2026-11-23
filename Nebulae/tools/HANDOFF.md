@@ -313,3 +313,6 @@ Merged the user's doc-products.html, doc-detail.html, doc-products.css, doc-prod
 - NLG7644 removed (Nov 20): product json/html/images/docs deleted, removed from related lists, industries data/extra text (now point to NLG8600 / NLN500a), home announcement -> NLG0192. tools/build_solutions.py accepts ONLY_DIR=industries to rebuild just the industry pages.
 - amr-water new images: WAITING for the files "Water Meter.webp" and "Water Meter (1).webp" (only a screenshot was received).
 - amr-water gallery = amr-water-1/2.webp (team files Nov 20); old amr-water-*.jpg still on disk (used by solutions pages).
+
+## Nov 23 (menu icon set + gas images, confirmed)
+- Team icon set in assets/images/menu/*.webp used for menu column titles + protocol logos on Products-menu cards (tools/apply_menu_icons.py rewritten to inject <img>). Gas AMR gallery: amr-gas-magnetic/inductive.webp first.
