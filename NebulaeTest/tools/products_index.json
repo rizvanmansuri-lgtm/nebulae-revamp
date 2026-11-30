@@ -32,7 +32,7 @@
   "type_label": "AMR Node",
   "proto_key": "lora",
   "proto_label": "LoRaWAN · Sigfox",
-  "image": "assets/images/products/amr-gas-device.jpg",
+  "image": "assets/images/products/amr-gas-inductive.webp",
   "tagline": "Battery-powered LoRaWAN gas-meter AMR with built-in pulse detection, tamper alerts and 5+ year battery life."
  },
  {
@@ -56,8 +56,20 @@
   "type_label": "AMR Node",
   "proto_key": "lora",
   "proto_label": "LoRaWAN · Sigfox",
-  "image": "assets/images/products/amr-water-device.jpg",
+  "image": "assets/images/products/amr-water-1.webp",
   "tagline": "Battery-powered water-meter AMR for magnetic, inductive and RS485 meters — LoRaWAN / Sigfox, 5+ year battery."
+ },
+ {
+  "slug": "nlg0192",
+  "file": "products/nlg0192.html",
+  "model": "NLG0192",
+  "name": "RS485 Modbus to 4G IoT Gateway NLG0192",
+  "type_key": "concentrator",
+  "type_label": "Concentrator",
+  "proto_key": "gsm",
+  "proto_label": "4G LTE · RS485 Modbus",
+  "image": "assets/images/products/nlg0192-1.webp",
+  "tagline": "Compact RS485 Modbus RTU to 4G LTE gateway — multi-slave polling, configurable MQTT client and FOTA."
  },
  {
   "slug": "nlg6770in",
@@ -68,7 +80,7 @@
   "type_label": "Gateway",
   "proto_key": "wisun",
   "proto_label": "Wi-SUN FAN 1.0",
-  "image": "assets/images/products/nlg6770in.jpg",
+  "image": "assets/images/products/nlg6770in-1.webp",
   "tagline": "i.MX6 Wi-SUN DCU for up to 200 nodes — IN865, +26 dBm, IP65, 85–528 VAC, 10 kV surge, 4 h backup."
  },
  {
@@ -80,7 +92,7 @@
   "type_label": "Gateway",
   "proto_key": "lora",
   "proto_label": "LoRa / LoRaWAN · IP65",
-  "image": "assets/images/products/nlg6x40g-in.jpg",
+  "image": "assets/images/products/nlg6x40g-in-1.webp",
   "tagline": "High-performance 8-channel industrial LoRaWAN gateway on NXP i.MX6 — IP65, 85–528 VAC, 4 h battery backup."
  },
  {
@@ -92,20 +104,8 @@
   "type_label": "Gateway",
   "proto_key": "lora",
   "proto_label": "LoRa / LoRaWAN · IP67",
-  "image": "assets/images/products/nlg6x40h-in.jpg",
+  "image": "assets/images/products/nlg6x40h-in-1.webp",
   "tagline": "High-performance 8-channel industrial LoRaWAN gateway on NXP i.MX6 — IP67 certified, 85–528 VAC, 5 W."
- },
- {
-  "slug": "nlg7644",
-  "file": "products/nlg7644.html",
-  "model": "NLG7644",
-  "name": "NebuLink LoRaWAN 4G Gateway NLG7644",
-  "type_key": "gateway",
-  "type_label": "Gateway",
-  "proto_key": "lora",
-  "proto_label": "LoRa / LoRaWAN · 4G",
-  "image": "assets/images/products/nlg7644-gateway.jpg",
-  "tagline": "8-channel LoRaWAN gateway with 4G LTE backhaul, GPS and a 1.2 GHz Cortex-A7 — 15 km line of sight."
  },
  {
   "slug": "nlg8140",
@@ -116,7 +116,7 @@
   "type_label": "Gateway",
   "proto_key": "lora",
   "proto_label": "LoRa / LoRaWAN",
-  "image": "assets/images/products/nlg8140.jpg",
+  "image": "assets/images/products/nlg8140-1.webp",
   "tagline": "Portable 8-channel LoRaWAN concentrator for field testing — SX1303, +27 dBm, Raspberry Pi 4."
  },
  {
@@ -128,7 +128,7 @@
   "type_label": "Gateway",
   "proto_key": "gsm",
   "proto_label": "4G LTE · SCADA RTU",
-  "image": "assets/images/products/nlg8400-board.jpg",
+  "image": "assets/images/products/nlg8400-1.webp",
   "tagline": "Cortex-A7 SCADA RTU with 4G LTE, RS232/RS485, analog and digital I/O for remote logic control and monitoring."
  },
  {
@@ -140,7 +140,7 @@
   "type_label": "Gateway",
   "proto_key": "wisun",
   "proto_label": "Wi-SUN FAN 1.0",
-  "image": "assets/images/products/nlg8520.jpg",
+  "image": "assets/images/products/nlg8520-1.webp",
   "tagline": "Wi-SUN FAN 1.0 gateway (DCU) for up to 250 nodes — IN865, IP65, 4G LTE, battery backup."
  },
  {
@@ -152,7 +152,7 @@
   "type_label": "Gateway",
   "proto_key": "gsm",
   "proto_label": "4G LTE · Ethernet · SCADA RTU",
-  "image": "assets/images/products/nlg8600-board.jpg",
+  "image": "assets/images/products/nlg8600-1.webp",
   "tagline": "Cortex-A7 SCADA RTU with 4G LTE, Ethernet, RS232/RS485, analog and digital I/O, RTC and SSL/TLS."
  },
  {
@@ -164,7 +164,7 @@
   "type_label": "EVK",
   "proto_key": "lora",
   "proto_label": "LoRa / LoRaWAN",
-  "image": "assets/images/products/nln0651i-board.jpg",
+  "image": "assets/images/products/nln0651i-1.webp",
   "tagline": "NLN500a based Arduino Nano-compatible LoRa evaluation kit with USB-C and Arduino IDE support."
  },
  {
@@ -176,7 +176,7 @@
   "type_label": "Module",
   "proto_key": "wisun",
   "proto_label": "Wi-SUN",
-  "image": "assets/images/products/nln0721-vs-sim.png",
+  "image": "assets/images/products/nln0721-1.webp",
   "tagline": "Sub-GHz Wi-SUN module based on the EFR32FG28 — +20 dBm, WPC certified, 26.68 × 16 mm."
  },
  {
@@ -188,7 +188,7 @@
   "type_label": "Module",
   "proto_key": "wisun",
   "proto_label": "Wi-SUN",
-  "image": "assets/images/products/nln0725is-module.png",
+  "image": "assets/images/products/nln0725is-1.webp",
   "tagline": "High power Wi-SUN module — up to +27 dBm (WPC limit), -107 dBm sensitivity, 39.5 × 16 mm."
  },
  {
@@ -200,7 +200,7 @@
   "type_label": "Module",
   "proto_key": "zigbee",
   "proto_label": "Zigbee · Thread · BLE 5",
-  "image": "assets/images/products/nln111p-module.jpg",
+  "image": "assets/images/products/nln111p-1.webp",
   "tagline": "EFR32MG21 based 2.4 GHz Zigbee / Thread / Bluetooth 5 module with PCB antenna."
  },
  {
@@ -208,11 +208,11 @@
   "file": "products/nln500a.html",
   "model": "NLN500a",
   "name": "NebuLink Node NLN500a (LoRaWAN)",
-  "type_key": "node",
-  "type_label": "Node",
+  "type_key": "module",
+  "type_label": "Module",
   "proto_key": "lora",
   "proto_label": "LoRa / LoRaWAN",
-  "image": "assets/images/products/nln500a-board.jpg",
+  "image": "assets/images/products/nln500a-1.webp",
   "tagline": "Compact STM32WL based LoRaWAN node — 16 × 32.6 mm, −135 dBm sensitivity (SF12), up to 10 km line of sight."
  },
  {
@@ -223,8 +223,8 @@
   "type_key": "module",
   "type_label": "Module",
   "proto_key": "lora",
-  "proto_label": "LoRa · Sigfox",
-  "image": "assets/images/products/nln500b-coin-scale.png",
+  "proto_label": "LoRa",
+  "image": "assets/images/products/nln500b-1.webp",
   "tagline": "Smallest STM32WL based LoRa module — LoRaWAN and Sigfox, −136 dBm sensitivity, +21 dBm TX, 26.68 × 16 mm."
  },
  {
@@ -236,7 +236,7 @@
   "type_label": "Module",
   "proto_key": "zigbee",
   "proto_label": "Zigbee · Matter · Thread",
-  "image": "assets/images/products/nln811p-module.jpg",
+  "image": "assets/images/products/nln811p-1.webp",
   "tagline": "EFR32MG24 based 2.4 GHz module for Matter, OpenThread, Zigbee and Bluetooth 5 with AI/ML accelerator."
  },
  {
@@ -248,7 +248,7 @@
   "type_label": "NIC Card",
   "proto_key": "wisun",
   "proto_label": "Wi-SUN / 6LoWPAN",
-  "image": "assets/images/products/nm0221i-nic-block-diagram.png",
+  "image": "assets/images/products/nm0221i-nic-1.webp",
   "tagline": "WPC certified NM0221-I based NIC card for IS16444 smart meters — 2-wire UART meter interface."
  },
  {
@@ -260,7 +260,7 @@
   "type_label": "Module",
   "proto_key": "wisun",
   "proto_label": "Wi-SUN",
-  "image": "assets/images/products/nm0221i-module.jpg",
+  "image": "assets/images/products/nm0221i-1.webp",
   "tagline": "WPC certified SoC-based Wi-SUN / IEEE 802.15.4 module for self-forming, self-healing mesh networks."
  },
  {
@@ -320,7 +320,7 @@
   "type_label": "Gateway",
   "proto_key": "lora",
   "proto_label": "LoRa · P2P",
-  "image": "assets/images/products/p2p-gateway-kit.jpg",
+  "image": "assets/images/products/p2p-gateway-1.webp",
   "tagline": "Compact, cost-effective single-channel LoRa gateway for point-to-point links with 4G LTE backhaul."
  },
  {
@@ -332,7 +332,7 @@
   "type_label": "System on Module",
   "proto_key": "som",
   "proto_label": "NXP i.MX6ULL · Yocto Linux",
-  "image": "assets/images/products/sls-som-mx6-module.jpg",
+  "image": "assets/images/products/sls-som-mx6-1.webp",
   "tagline": "Cost-effective, power-efficient NXP i.MX6ULL Cortex-A7 system on module with Yocto Linux BSP."
  }
 ]

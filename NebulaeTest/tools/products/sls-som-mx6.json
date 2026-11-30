@@ -20,9 +20,14 @@
  ],
  "gallery": [
   {
-   "file": "sls-som-mx6-module.jpg",
-   "alt": "SLS-SoM-MX6 system on module, top view with i.MX6ULL processor, DDR3L and NAND flash",
-   "label": "Module view"
+   "file": "sls-som-mx6-1.webp",
+   "alt": "SLS-SoM-MX6 i.MX6ULL system on module, top view",
+   "label": "Top view"
+  },
+  {
+   "file": "sls-som-mx6-2.webp",
+   "alt": "SLS-SoM-MX6 i.MX6ULL system on module, bottom view",
+   "label": "Bottom view"
   }
  ],
  "quick": [

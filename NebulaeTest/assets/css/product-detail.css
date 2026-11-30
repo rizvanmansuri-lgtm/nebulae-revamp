@@ -6,8 +6,7 @@
 
 :root{--navy:#313185;--electric:#4f46e5;--cyan:#06b6d4;
   --ink:#111827;--inkm:#374151;--inks:#6b7280;
-  --border:#E5E7EB;--white:#fff;
-  --font:'Poppins',sans-serif;--fcond:'Outfit',sans-serif;}
+  --border:#E5E7EB;--white:#fff;}
 *,*::before,*::after{box-sizing:border-box;}
 html{scroll-behavior:smooth;}
 body{font-family:var(--font);color:var(--ink);background:#fff;
@@ -17,13 +16,6 @@ a{text-decoration:none;}
 img{max-width:100%;}
 #nblProgressBar{position:fixed;top:0;left:0;height:3px;width:0%;z-index:99999;
   background:linear-gradient(90deg,#4f46e5,#06b6d4);transition:width .1s;pointer-events:none;}
-#nblBackTop{position:fixed;bottom:2rem;right:2rem;z-index:8887;width:44px;height:44px;
-  border-radius:50%;background:rgba(255,255,255,.92);border:1.5px solid #e5e7eb;
-  box-shadow:0 4px 16px rgba(0,0,0,.12);display:flex;align-items:center;justify-content:center;
-  cursor:pointer;color:#4f46e5;opacity:0;transform:translateY(12px);
-  transition:opacity .3s,transform .3s;}
-#nblBackTop.visible{opacity:1;transform:translateY(0);}
-#nblBackTop:hover{background:#4f46e5;color:#fff;}
 
 /* ══ BREADCRUMB ══ */
 .pd-top-bar{background:#f5f7ff;border-bottom:1px solid #e5e7eb;padding:.75rem 0;}
@@ -120,8 +112,7 @@ img{max-width:100%;}
 @keyframes pdPulse{0%,100%{box-shadow:0 0 0 0 rgba(16,185,129,.5)}50%{box-shadow:0 0 0 5px rgba(16,185,129,0)}}
 .pd-cta-box__lead{font-size:.78rem;color:#6b7280;text-align:right;}
 .pd-cta-box__lead strong{display:block;color:#111827;font-weight:700;}
-/* .pd-qty-row{display:flex;align-items:center;gap:.65rem;margin-bottom:1rem;} */
-.pd-qty-row{display: none;}
+.pd-qty-row{display:flex;align-items:center;gap:.65rem;margin-bottom:1rem;}
 .pd-qty-label{font-size:.78rem;font-weight:700;color:#374151;flex-shrink:0;}
 .pd-qty-ctrl{display:flex;align-items:center;border:1.5px solid #e5e7eb;
   border-radius:10px;overflow:hidden;}
@@ -150,7 +141,7 @@ img{max-width:100%;}
   color:#374151;background:#f5f7ff;border:1.5px solid #e5e7eb;
   cursor:pointer;transition:all .2s;text-decoration:none;}
 .pd-action-btn:hover{border-color:#4f46e5;color:#4f46e5;background:#f0f3ff;}
-.pd-action-btn {display: none;}
+
 /* ══ TABS ══ */
 .pd-tabs-section{background:#fff;border-top:2px solid #f0f0f8;margin-top:2rem;}
 .pd-tabs-bar{display:flex;border-bottom:2px solid #e5e7eb;overflow-x:auto;scrollbar-width:none;}

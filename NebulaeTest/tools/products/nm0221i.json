@@ -20,9 +20,14 @@
  ],
  "gallery": [
   {
-   "file": "nm0221i-module.jpg",
-   "alt": "NM0221-I Wi-SUN module shown next to an Indian coin, 34.2 mm long",
-   "label": "Module with coin scale"
+   "file": "nm0221i-1.webp",
+   "alt": "NM0221-I Wi-SUN module board",
+   "label": "Board view"
+  },
+  {
+   "file": "nm0221i-2.webp",
+   "alt": "NM0221-I Wi-SUN module next to a coin for scale",
+   "label": "Size vs coin"
   }
  ],
  "quick": [

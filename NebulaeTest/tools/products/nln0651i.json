@@ -20,9 +20,14 @@
  ],
  "gallery": [
   {
-   "file": "nln0651i-board.jpg",
-   "alt": "NLN0651-i LoRa Arduino EVK board with Nebulae NLN500a module, USB-C port and U.FL antenna connector",
+   "file": "nln0651i-1.webp",
+   "alt": "NLN0651-i LoRa Arduino-compatible EVK board",
    "label": "EVK board"
+  },
+  {
+   "file": "nln0651i-2.webp",
+   "alt": "NLN0651-i LoRa EVK with USB cable and antenna",
+   "label": "Kit contents"
   },
   {
    "file": "nln0651i-pinout.png",

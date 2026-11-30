@@ -20,14 +20,19 @@
  ],
  "gallery": [
   {
+   "file": "nm0221i-nic-1.webp",
+   "alt": "NM0221-I NIC Card NM0221-I module board",
+   "label": "Board view"
+  },
+  {
+   "file": "nm0221i-nic-2.webp",
+   "alt": "NM0221-I NIC Card NM0221-I module next to a coin for scale",
+   "label": "Size vs coin"
+  },
+  {
    "file": "nm0221i-nic-block-diagram.png",
    "alt": "NM0221-I NIC card functional block diagram showing the main board and antenna board",
    "label": "Block diagram"
-  },
-  {
-   "file": "nm0221i-module.jpg",
-   "alt": "NM0221-I module used on the NIC card, shown next to an Indian coin",
-   "label": "NM0221-I module"
   }
  ],
  "quick": [

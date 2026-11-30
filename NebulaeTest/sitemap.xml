@@ -2,13 +2,11 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://www.nebulae.io/about.html</loc><lastmod>2026-10-09</lastmod></url>
   <url><loc>https://www.nebulae.io/awards.html</loc><lastmod>2026-10-09</lastmod></url>
-  <url><loc>https://www.nebulae.io/blog-detail.html</loc><lastmod>2026-10-09</lastmod></url>
   <url><loc>https://www.nebulae.io/blog.html</loc><lastmod>2026-10-09</lastmod></url>
+  <url><loc>https://www.nebulae.io/case-studies.html</loc><lastmod>2026-11-17</lastmod></url>
   <url><loc>https://www.nebulae.io/capabilities.html</loc><lastmod>2026-10-09</lastmod></url>
   <url><loc>https://www.nebulae.io/careers.html</loc><lastmod>2026-10-09</lastmod></url>
   <url><loc>https://www.nebulae.io/contact.html</loc><lastmod>2026-10-09</lastmod></url>
-  <url><loc>https://www.nebulae.io/event-detail.html</loc><lastmod>2026-10-09</lastmod></url>
-  <url><loc>https://www.nebulae.io/events.html</loc><lastmod>2026-10-09</lastmod></url>
   <url><loc>https://www.nebulae.io/</loc><lastmod>2026-10-09</lastmod></url>
   <url><loc>https://www.nebulae.io/industries.html</loc><lastmod>2026-10-09</lastmod></url>
   <url><loc>https://www.nebulae.io/faq.html</loc><lastmod>2026-10-21</lastmod></url>
@@ -24,8 +22,6 @@
   <url><loc>https://www.nebulae.io/industries/smart-city-solutions.html</loc><lastmod>2026-10-09</lastmod></url>
   <url><loc>https://www.nebulae.io/industries/sos-devices.html</loc><lastmod>2026-10-09</lastmod></url>
   <url><loc>https://www.nebulae.io/industries/telematics-fleet.html</loc><lastmod>2026-10-09</lastmod></url>
-  <url><loc>https://www.nebulae.io/news-detail.html</loc><lastmod>2026-10-09</lastmod></url>
-  <url><loc>https://www.nebulae.io/news.html</loc><lastmod>2026-10-09</lastmod></url>
   <url><loc>https://www.nebulae.io/privacy.html</loc><lastmod>2026-10-09</lastmod></url>
   <url><loc>https://www.nebulae.io/products.html</loc><lastmod>2026-10-09</lastmod></url>
   <url><loc>https://www.nebulae.io/resources.html</loc><lastmod>2026-10-09</lastmod></url>
@@ -53,7 +49,14 @@
   <url><loc>https://www.nebulae.io/solutions/smart-street-light.html</loc><lastmod>2026-10-09</lastmod></url>
   <url><loc>https://www.nebulae.io/solutions/smart-water-meter.html</loc><lastmod>2026-10-09</lastmod></url>
   <url><loc>https://www.nebulae.io/solutions/transformer-monitoring.html</loc><lastmod>2026-10-09</lastmod></url>
-  <url><loc>https://www.nebulae.io/team.html</loc><lastmod>2026-10-09</lastmod></url>
   <url><loc>https://www.nebulae.io/services/lorawan-network-server.html</loc><lastmod>2026-10-12</lastmod></url>
   <url><loc>https://www.nebulae.io/industries/iot-logistics.html</loc><lastmod>2026-10-12</lastmod></url>
+  <url><loc>https://www.nebulae.io/news-events.html</loc><lastmod>2026-11-14</lastmod></url>
+  <url><loc>https://www.nebulae.io/blog-nebulae-iot-platform.html</loc><lastmod>2026-11-14</lastmod></url>
+  <url><loc>https://www.nebulae.io/blog-industry-4-0-smart-manufacturing.html</loc><lastmod>2026-11-14</lastmod></url>
+  <url><loc>https://www.nebulae.io/blog-understanding-smart-metering.html</loc><lastmod>2026-11-14</lastmod></url>
+  <url><loc>https://www.nebulae.io/event-efy-expo-gujarat-2026.html</loc><lastmod>2026-11-16</lastmod></url>
+  <url><loc>https://www.nebulae.io/event-smart-meter-summit.html</loc><lastmod>2026-11-16</lastmod></url>
+  <url><loc>https://www.nebulae.io/services/nms.html</loc></url>
+  <url><loc>https://www.nebulae.io/solutions/energy-management.html</loc></url>
 </urlset>

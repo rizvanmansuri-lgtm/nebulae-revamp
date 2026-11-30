@@ -20,14 +20,24 @@
  ],
  "gallery": [
   {
-   "file": "nln0721-vs-sim.png",
-   "alt": "NebuLink Module NLN0721 shown beside a standard SIM card for size comparison",
-   "label": "vs SIM card"
+   "file": "nln0721-1.webp",
+   "alt": "NLN0721 Wi-SUN module top view",
+   "label": "Top view"
   },
   {
-   "file": "nln0721-module-photo.png",
-   "alt": "NLN0721 Wi-SUN module, 26.69 mm long, beside a 25 mm SIM card",
-   "label": "Module view"
+   "file": "nln0721-2.webp",
+   "alt": "NLN0721 Wi-SUN module on PCB, top view",
+   "label": "Top view (PCB)"
+  },
+  {
+   "file": "nln0721-3.webp",
+   "alt": "NLN0721 Wi-SUN module bottom view with pin labels",
+   "label": "Bottom view"
+  },
+  {
+   "file": "nln0721-4.webp",
+   "alt": "NLN0721 Wi-SUN module next to a SIM card for scale",
+   "label": "Size vs SIM"
   }
  ],
  "quick": [

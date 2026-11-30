@@ -67,9 +67,14 @@ def build(p):
     if sub == 'industries':
         for _e in ('jpg', 'webp', 'png'):
             if os.path.exists(f'{ROOT}assets/images/industries/{slug}.{_e}'): _ph = f'../assets/images/industries/{slug}.{_e}'; break
+    _url = None
+    if sub == 'industries' and not _ph:
+        _url = json.load(open(ROOT + 'tools/industry_photos.json', encoding='utf-8')).get(slug)
+        if _url: _ph = _url + '?auto=format&fit=crop&w=1200&h=760&q=70'
     if _ph:
         _pr = imgsrc(ov['img'])
-        hero_img = (f'<img class="slx-scene" src="{_ph}" alt="{E(p["crumb"])} — IoT deployment" width="900" height="560"/>'
+        _oe = f' onerror="this.onerror=null;this.src=\'{_pr}\';this.style.objectFit=\'contain\'"' if _url else ''
+        hero_img = (f'<img class="slx-scene" src="{_ph}" alt="{E(p["crumb"])} — IoT deployment" width="900" height="560"{_oe}/>'
                     f'<img class="slx-scene-prod" src="{_pr}" alt="{E(ov["alt"])}" width="240" height="160" loading="lazy"/>')
     else:
         hero_img = f'<img src="{imgsrc(ov["img"])}" alt="{E(ov["alt"])}" width="900" height="560"/>'
@@ -285,6 +290,7 @@ def build(p):
     return h
 
 for p in PAGES:
+    if os.environ.get('ONLY_DIR') and p['dir'] != os.environ['ONLY_DIR']: continue
     out = ROOT + p['dir'] + '/' + p['slug'] + '.html'
     os.makedirs(os.path.dirname(out), exist_ok=True)
     open(out, 'w', encoding='utf-8').write(build(p))

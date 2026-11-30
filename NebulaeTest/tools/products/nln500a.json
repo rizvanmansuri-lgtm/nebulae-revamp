@@ -3,8 +3,8 @@
  "model": "NLN500a",
  "full": "NebuLink Node NLN500a (LoRaWAN)",
  "title_name": "NebuLink Node",
- "type_key": "node",
- "type_label": "Node",
+ "type_key": "module",
+ "type_label": "Module",
  "proto_key": "lora",
  "proto_crumb": "LoRa",
  "proto_label": "LoRa / LoRaWAN",
@@ -20,19 +20,19 @@
  "tagline": "Compact STM32WL based LoRaWAN node — 16 × 32.6 mm, −135 dBm sensitivity (SF12), up to 10 km line of sight.",
  "gallery": [
   {
-   "file": "nln500a-board.jpg",
-   "alt": "NLN500a NebuLink Node — top view of the LoRaWAN board",
+   "file": "nln500a-1.webp",
+   "alt": "NLN500a LoRaWAN node module with shield",
+   "label": "Shielded module"
+  },
+  {
+   "file": "nln500a-2.webp",
+   "alt": "NLN500a LoRaWAN node board",
    "label": "Board view"
   },
   {
-   "file": "nln500a-chip-closeup.jpg",
-   "alt": "NLN500a close-up of the STM32WL wireless microcontroller and RF section",
-   "label": "STM32WL SoC"
-  },
-  {
-   "file": "nln500a-antenna-closeup.jpg",
-   "alt": "NLN500a close-up of the RF antenna connector and board edge castellations",
-   "label": "RF connector"
+   "file": "nln500a-3.webp",
+   "alt": "NLN500a LoRaWAN node board, alternate view",
+   "label": "Board bottom"
   }
  ],
  "quick": [

@@ -20,9 +20,14 @@
  ],
  "gallery": [
   {
-   "file": "nlg8400-board.jpg",
-   "alt": "NLG8400 SCADA RTU board with screw terminals and external cellular antenna",
+   "file": "nlg8400-1.webp",
+   "alt": "NLG8400 SCADA RTU board with screw terminals",
    "label": "Board view"
+  },
+  {
+   "file": "nlg8400-2.webp",
+   "alt": "NLG8400 SCADA RTU board with external cellular antenna",
+   "label": "Board with antenna"
   },
   {
    "file": "nlg8400-application.png",
@@ -312,7 +317,6 @@
   }
  ],
  "related": [
-  "nlg7644",
   "nlg8140"
  ],
  "primary_doc": "./assets/docs/NLG8400_Brochure.pdf"

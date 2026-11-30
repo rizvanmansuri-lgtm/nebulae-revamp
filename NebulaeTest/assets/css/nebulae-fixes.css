@@ -24,7 +24,7 @@ html{scroll-padding-top:calc(var(--nbl-hdr) + 12px);}
 
 /* ── 3. FLOATING WIDGETS ── */
 /* back to top (above WhatsApp) */
-#nblBackTop{position:fixed;bottom:5.75rem;right:2rem;left:auto;top:auto;z-index:8887;width:44px;height:44px;padding:0;border-radius:50%;background:rgba(255,255,255,.95);border:1.5px solid #e5e7eb;box-shadow:0 4px 16px rgba(0,0,0,.12);display:flex;align-items:center;justify-content:center;cursor:pointer;color:#4f46e5;opacity:0;visibility:hidden;transform:translateY(12px);transition:opacity .3s,transform .3s,background .2s,border-color .2s,visibility .3s;}
+#nblBackTop{position:fixed;z-index:8887;width:44px;height:44px;padding:0;border-radius:50%;background:rgba(255,255,255,.95);border:1.5px solid #e5e7eb;box-shadow:0 4px 16px rgba(0,0,0,.12);display:flex;align-items:center;justify-content:center;cursor:pointer;color:#4f46e5;opacity:0;visibility:hidden;transform:translateY(12px);transition:opacity .3s,transform .3s,background .2s,border-color .2s,visibility .3s;}
 #nblBackTop.visible{opacity:1;visibility:visible;transform:translateY(0);}
 #nblBackTop:hover{background:#4f46e5;border-color:#4f46e5;color:#fff;box-shadow:0 8px 24px rgba(79,70,229,.35);}
 #nblBackTop:focus-visible,.nbl-sticky-btn:focus-visible,.nbl-float-tab:focus-visible,.nbl-float-close:focus-visible{outline:3px solid #06b6d4;outline-offset:2px;}
@@ -37,7 +37,7 @@ html{scroll-padding-top:calc(var(--nbl-hdr) + 12px);}
   .nbl-sticky-cta{bottom:1rem;right:1rem;}
   .nbl-sticky-btn{padding:.75rem;width:48px;height:48px;justify-content:center;font-size:0;gap:0;}   /* icon-only on phones */
   .nbl-sticky-btn svg{width:24px;height:24px;}
-  #nblBackTop{bottom:4.5rem;right:1rem;width:40px;height:40px;}
+  #nblBackTop{width:40px;height:40px;}
 }
 /* Get-Quote drawer */
 #nblFloatForm{position:fixed;right:0;top:50%;transform:translate(100%,-50%);z-index:8879;width:320px;max-width:calc(100vw - 44px);max-height:calc(100vh - 24px);background:#fff;border-radius:16px 0 0 16px;box-shadow:-8px 0 40px rgba(79,70,229,.15);border:1.5px solid #e5e7eb;border-right:none;transition:transform .4s cubic-bezier(.22,1,.36,1),box-shadow .3s;display:block;}
@@ -90,3 +90,43 @@ img,video,svg{max-width:100%;}
 .pg-card__tag,.sv-rel-card__tag{filter:brightness(.7)}
 th[style*="06b6d4"]{color:#0e7490!important}
 [style*="9ca3af"]:not(footer *):not(header *):not([class*="--dark"] *):not(.pg-globe-section *):not(.nbl-why-section *):not(.ct-info-wrap *):not(.nbl-industries-section *):not(.nbl-products-section *):not(.nbl-map-section *){color:#6b7280!important}
+
+/* Footer social icons (apply_footer.py) */
+.atl-footer__socials{display:flex;gap:.6rem;margin-top:1.1rem}
+.atl-footer__social{width:36px;height:36px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;color:#fff!important;border:1px solid rgba(255,255,255,.4);transition:background .2s,border-color .2s,transform .2s}
+.atl-footer__social:hover{background:#06b6d4;border-color:#06b6d4;transform:translateY(-2px)}
+.atl-footer__list li+li{margin-top:.45rem}
+
+/* Home – Events section (tools/apply_home_updates.py) */
+.hm-events-section{background:#f6f8ff;padding:5.5rem 0;position:relative}
+.hm-ev-card{display:flex;flex-direction:column;height:100%;background:#fff;border:1.5px solid #e5e7eb;border-radius:18px;overflow:hidden;text-decoration:none!important;color:#0f172a;transition:transform .25s,box-shadow .25s}
+.hm-ev-card:hover{transform:translateY(-5px);box-shadow:0 20px 56px rgba(79,70,229,.14)}
+.hm-ev-card__img{position:relative;display:block;aspect-ratio:4/3;overflow:hidden;background:#e8ecf8}
+.hm-ev-card__img img{width:100%;height:100%;object-fit:cover;display:block}
+.hm-ev-card__badge{position:absolute;top:.8rem;left:.8rem;font-size:.68rem;font-weight:800;letter-spacing:.06em;text-transform:uppercase;padding:.3rem .7rem;border-radius:999px;color:#fff}
+.hm-ev-card__badge--up{background:#059669}.hm-ev-card__badge--past{background:#64748b}
+.hm-ev-card__body{display:flex;flex-direction:column;gap:.4rem;padding:1.25rem 1.4rem 1.4rem;flex:1}
+.hm-ev-card__tag{align-self:flex-start;font-size:.64rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase;padding:.25rem .65rem;border-radius:999px;background:rgba(79,70,229,.1);color:#4f46e5}
+.hm-ev-card__title{font-size:1.15rem;line-height:1.3;color:#0f172a}
+.hm-ev-card__meta{font-size:.88rem;color:#475569}
+.hm-ev-card__link{margin-top:auto;padding-top:.6rem;font-weight:700;font-size:.9rem;color:#4f46e5}
+
+/* Share button on detail pages */
+.nbl-share-btn{display:inline-flex;align-items:center;gap:.4rem;cursor:pointer;font:inherit}
+.sl-jump-pill.nbl-share-btn{border:1px solid rgba(255,255,255,.18);background:rgba(255,255,255,.08);color:inherit}
+.sl-hero__inner>.nbl-share-btn,.pg-hero .container>.nbl-share-btn{margin-top:1.25rem;padding:.5rem 1rem;border-radius:999px;border:1px solid rgba(255,255,255,.25);background:rgba(255,255,255,.08);color:#fff;font-size:.85rem;font-weight:600}
+
+/* Solution pages: hardware photo strip */
+.sl-hw-card{display:flex;flex-direction:column;height:100%;text-decoration:none;background:#fff;border:1.5px solid #e5e7eb;border-radius:16px;overflow:hidden;transition:transform .25s ease,box-shadow .25s ease,border-color .25s ease}
+.sl-hw-card:hover{transform:translateY(-4px);box-shadow:0 16px 40px rgba(79,70,229,.12);border-color:rgba(79,70,229,.3)}
+.sl-hw-card__img{display:flex;align-items:center;justify-content:center;aspect-ratio:4/3;background:#f4f5fb}
+.sl-hw-card__img img{max-width:100%;max-height:100%;object-fit:contain}
+.sl-hw-card__model{padding:.85rem 1rem 0;font-weight:800;font-size:.95rem;color:#111827}
+.sl-hw-card__name{padding:.15rem 1rem 1rem;font-size:.78rem;color:#4b5563;line-height:1.45}
+.sl-hw-card__img{position:relative;overflow:hidden;width:100%}
+.sl-hw-card__img img{position:absolute;inset:0;width:100%;height:100%;padding:.6rem;object-fit:contain}
+.sl-jump-pill.nbl-share-btn{color:rgba(255,255,255,.65);font-size:.76rem;font-weight:600;padding:.38rem .95rem;border-radius:100px}
+.sl-jump-pill.nbl-share-btn:hover{color:#fff}
+
+/* Uploaded icon set inside icon tiles (industries listing / home) */
+.pg-ind-card__icon img,.nbl-ind-card__icon img{width:34px !important;height:34px !important;padding:0 !important;border:0 !important;border-radius:0 !important;background:none !important;box-shadow:none !important;object-fit:contain;display:block;max-width:none}

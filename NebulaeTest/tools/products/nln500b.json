@@ -7,8 +7,8 @@
  "type_label": "Module",
  "proto_key": "lora",
  "proto_crumb": "LoRa",
- "proto_label": "LoRa · Sigfox",
- "badge": "LoRaWAN + Sigfox Module",
+ "proto_label": "LoRa",
+ "badge": "LoRaWAN Module",
  "category": "LoRaWAN and Sigfox IoT Module",
  "meta_desc": "NebuLink Module NLN500b — the smallest STM32WL based LoRa module (26.68 x 16 x 3.6 mm). LoRaWAN and Sigfox, -136 dBm sensitivity, +21 dBm TX, 9-ch ADC, OTA updates, AES-256.",
  "desc": "The NebuLink Module NLN500b is the smallest STM32WL based LoRa module. Built on the STM32WL SoC with an embedded LoRaWAN transceiver, it operates in the 865/868 MHz band and uses the LoRa (Long-Range) and Sigfox protocols for long range, low power and secure data transmission in M2M and IoT applications.",
@@ -20,19 +20,14 @@
  "tagline": "Smallest STM32WL based LoRa module — LoRaWAN and Sigfox, −136 dBm sensitivity, +21 dBm TX, 26.68 × 16 mm.",
  "gallery": [
   {
-   "file": "nln500b-coin-scale.png",
-   "alt": "NLN500b NebuLink Module shown next to an Indian coin for scale, 26.68 mm long",
-   "label": "Coin scale"
+   "file": "nln500b-1.webp",
+   "alt": "NLN500b LoRa module top view",
+   "label": "Top view"
   },
   {
-   "file": "nln500b-vs-sim.png",
-   "alt": "NebuLink Module NLN500b shown next to a standard SIM card for size comparison",
-   "label": "vs SIM card"
-  },
-  {
-   "file": "nln500b-sim-detail.png",
-   "alt": "Detailed size comparison of the module, 26.69 mm by 16 mm, against a 25 mm by 15 mm SIM card",
-   "label": "Size detail"
+   "file": "nln500b-2.webp",
+   "alt": "NLN500b LoRa module next to a SIM card for scale",
+   "label": "Size vs SIM"
   }
  ],
  "quick": [
@@ -69,7 +64,7 @@
  ],
  "stats": [
   {
-   "num": "> 10 km",
+   "num": "≤ 10 km",
    "label": "RF range, line of sight"
   },
   {
@@ -152,7 +147,7 @@
     ],
     [
      "RF Range (Line of Sight)",
-     "More than 10 km"
+     "Up to 10 km"
     ],
     [
      "RF Data Rate",
@@ -258,7 +253,7 @@
    "color": "#d97706",
    "bg": "rgba(251,191,36,.12)",
    "t": "Long Range, High Sensitivity",
-   "d": "−136 dBm sensitivity (DR0 / SF12) and more than 10 km line-of-sight range."
+   "d": "−136 dBm sensitivity (DR0 / SF12) and up to 10 km line-of-sight range."
   },
   {
    "icon": "bolt",

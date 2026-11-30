@@ -24,7 +24,7 @@ Suggested Subject: `[Nebulae website] {{subject}}` · Reply-To: `{{reply_to}}` �
 | Contact / quote form (+ pre-fill from `contact.html?product=..&qty=..&type=sample`) | contact.html | contact | "Contact form — <inquiry type>" |
 | Floating "Get Quote" | index.html | quote | "Quick quote request (floating form)" |
 | Request a Sample / EVK modal | index.html | quote | "Sample / EVK request" |
-| Newsletter (3 boxes) | index.html, blog.html, events.html | newsletter | "Newsletter subscription" |
+| Newsletter (3 boxes) | index.html, blog.html, news-events.html | newsletter | "Newsletter subscription" |
 
 ## 4. Built-in protection
 Hidden honeypot field, 20 s cool-down per form+email (CONFIG.COOLDOWN_SEC), 15 s timeout, validation (name, email, phone 8–15 digits, company, subject, message ≥ 20 chars, consent tick on contact). In EmailJS also enable *Allowed domains* (Account → Security) for your live domain.

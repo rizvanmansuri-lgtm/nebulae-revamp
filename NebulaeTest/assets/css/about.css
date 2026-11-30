@@ -7,8 +7,7 @@
 
 :root{--navy:#313185;--electric:#4f46e5;--cyan:#06b6d4;
   --ink:#111827;--inkm:#374151;--inks:#6b7280;
-  --border:#E5E7EB;--surf:#F5F7FA;--white:#fff;
-  --font:'Poppins',sans-serif;--fcond:'Outfit',sans-serif;}
+  --border:#E5E7EB;--surf:#F5F7FA;--white:#fff;}
 *,*::before,*::after{box-sizing:border-box;}
 html{scroll-behavior:smooth;}
 body{font-family:var(--font);color:var(--ink);background:#fff;
@@ -20,13 +19,7 @@ img{max-width:100%;}
 /* ── Utilities ── */
 #nblProgressBar{position:fixed;top:0;left:0;height:3px;width:0%;z-index:99999;
   background:linear-gradient(90deg,#4f46e5,#06b6d4);transition:width .1s;pointer-events:none;}
-#nblBackTop{position:fixed;bottom:2rem;right:2rem;z-index:8887;width:44px;height:44px;
-  border-radius:50%;background:rgba(255,255,255,.92);border:1.5px solid #e5e7eb;
-  box-shadow:0 4px 16px rgba(0,0,0,.12);display:flex;align-items:center;justify-content:center;
-  cursor:pointer;color:#4f46e5;opacity:0;transform:translateY(12px);
-  transition:opacity .3s,transform .3s;backdrop-filter:blur(8px);}
-#nblBackTop.visible{opacity:1;transform:translateY(0);}
-#nblBackTop:hover{background:#4f46e5;color:#fff;}
+#nblBackTop{backdrop-filter:blur(8px);}
 .ab-skip{position:absolute;top:-100px;left:1rem;background:#4f46e5;color:#fff;
   padding:.5rem 1rem;border-radius:0 0 8px 8px;font-weight:700;font-size:.85rem;
   text-decoration:none;z-index:99999;transition:top .2s;}

@@ -226,3 +226,95 @@ Markup lives in tools/templates/quote-drawer.html; tools/apply_shared_assets.py 
 
 ## Industry photos
 Put <slug>.jpg in assets/images/industries/ (list in README.txt there) and run tools/build_solutions.py. Missing photo = falls back to product image.
+Interim: tools/industry_photos.json maps slug -> Unsplash URL (12 industries; iot-in-defence has none yet). A local assets/images/industries/<slug>.jpg wins over the URL. If the remote image fails to load, the page swaps to the product image.
+
+## CSS / SEO cleanup (Oct 23)
+- Embedded <style> blocks that were copy-pasted on many pages are now shared cached files (assets/css/pg-pages.css, sv-extra.css, sl-inline.css, lg-pages.css), linked at the same place so the cascade is unchanged. apply_shared_assets.py does this automatically after any generator run.
+- 360 redundant CSS declarations (same selector re-declared later) removed, 73 emptied rules dropped; unused contact.css / products.css and the stray "nebulae-page copy.css" removed; a stray "}" in nebulae-nav.css fixed (rules kept global as before).
+- tools/seo_fix.py (runs automatically): title <=70, description <=160, og:url/image/site_name, twitter cards, BreadcrumbList JSON-LD, product-detail.html noindex. Every rewrite is listed in tools/seo_changes.csv — edit titles there/in the pages if you prefer your original wording.
+- tools/img_dims.py adds width/height to local images (home tech-logo strip excluded on purpose).
+- assets/images/og-nebulae.jpg is the default social-share image (replace with a designed one when available).
+
+## index-new.html (reworked home page — separate preview, index.html is untouched)
+- Files: index-new.html, assets/css/index-new.css, assets/js/index-new.js, built by tools/build_index_new.py (reads index.html; re-run it after changing index.html's header/footer). It is `noindex` with canonical to the live home page and is not in the sitemap.
+- To drop it: delete index-new.html, assets/css/index-new.css, assets/js/index-new.js (and the build script). To adopt it: back up index.html, copy index-new.html over it, remove the noindex line and the "(new home preview)" part of the title.
+- Changes vs index.html: plain-language intro + Request-a-Quote button in the hero; hero stats limited to what the site can back up (6+ protocols, 13 industries, Pan-India); stats band shows real values (count-up only when scrolled into view, skipped for reduced-motion); photo product cards; new 3-question product finder (rule table in index-new.js — edit TAG/WHY there); 13 industry photo tiles (photos from tools/industry_photos.json or assets/images/industries/); protocol comparison + solutions-by-sector collapsed under "Go deeper"; sample-kit block moved up; single newsletter; sticky section nav, back-to-top, pause button for the logo strip, reduced-motion CSS, Swiper guard.
+- Left out on purpose (still in index.html): "What's New" (stale 2025 dates), case studies, testimonials and press logos (placeholder content), use-case selector (replaced by the finder). Add back real ones when available.
+- Stats band numbers (500+/200+/10K+/10+) are copied from index.html and disagree with About page (487+/195+/975K+/9+) — decide the true figures.
+- index-new design pass (Oct 28): comparison table is a full section again; "very dark" navy sections (hero, why-Nebulae, stats, CTA, newsletter) use a brighter indigo→blue gradient with glows + circuit pattern (body.nin rules in index-new.css, dark version only — the light theme overrides them); added announcement pill, wave divider, 5-step "How we work", "Works with your stack" grid and partner logos; only "Solutions by sector" stays collapsed.
+
+## Services listing + menu completeness (Nov 12, 2026)
+- services.html now lists all 18 services (12 core + HES electricity/gas/water, CityCharge CCMS+EV, LMS, LNS under new filter `platform`, class `sv-card--plat`). Titles and "View Details" buttons link to services/*.html.
+- Header (desktop mega + mobile accordion), footer and tools/templates/header.html / footer.html now include every service page.
+
+## Combined final (Nov 12, 2026)
+Merged the user's doc-products.html, doc-detail.html, doc-products.css, doc-products.js and products.css into the latest build; header/footer, shared assets and SEO pass applied to them. Not merged: indexold.html, "nebulae-page copy.css", contact.css (unreferenced by live pages).
+
+## About menu / News & Events / Blog (Nov 14, 2026)
+- About Us dropdown is now a single narrow column (class atl-mega__panel--narrow, no titles/descriptions): About Us, Partners & Certificates (about.html#ab-certifications), FAQ, Blog, News & Events. Mobile drawer mirrors it. Careers/Team/Events/News links removed from the menu (careers.html, team.html still exist).
+- news.html + events.html merged into news-events.html (tabs #news / #events; built by tools/build_news_events.py from tools/templates/news_*). news-detail.html / event-detail.html kept. Old URLs removed from sitemap.
+- Blog: blog-detail.html (dummy) removed. blog.html + 3 article pages (blog-*.html) built by tools/build_blog.py from nebulae.io posts from the full original article HTML in tools/templates/blog_src/*.html (text verbatim, incl. original typos such as 'RS484'); cover images in assets/images/blog/.
+
+## Events data + landline removal (Nov 16, 2026)
+- Events come from tools/events_data.json (EFY Expo Gujarat 2026 upcoming, Smart Meter Summit past). `python3 tools/build_events.py` regenerates the Events tab of news-events.html and event-<slug>.html detail pages (old dummy events + event-detail.html removed). Schedule/FAQ show for upcoming only, gallery for past only; empty fields hide their section. No event images/gallery/brochure yet (images from the React project's assets/events not supplied).
+- Landline +91-02692-232501/02 removed everywhere (tools/remove_landline.py, idempotent). Footer/CTA phone now shows +91 9898042339. NOTE: header top-bar link text is +91 9898042339 but its href is tel:+917486031238 (pre-existing mismatch) — confirm which number is correct.
+
+## News & Events simplified (Nov 16, 2026)
+- No news exist yet: tabs, dummy news and news-detail.html removed. news-events.html is now ONE listing of events (tag "Event" + Upcoming/Past badge, filter All/Upcoming/Past), built by tools/build_events.py from tools/events_data.json (build_news_events.py and its templates are gone; earlier notes about them are obsolete).
+- Event images in assets/images/events/ (card image, banner = detail hero, listing hero collage, 10 Smart Meter Summit gallery photos). Past events show the gallery; upcoming show schedule + FAQ.
+- When news exists again, add a "type":"News" item type (card already shows e["type"] as the tag).
+
+## Nov 16 – team removal, contact subjects, events, index1
+- About: Team section removed; team.html deleted (also from sitemap/404 search).
+- Contact: inquiry buttons order = Buy, Product Samples, Solutions, Custom, Meeting, Support, Partnership (must match INQ array in assets/js/nebulae-forms.js). Subject auto-fills; URL params inquiry/topic/product/type; manual subject change stops auto-fill.
+- Events: schedule shows for all events; gallery (grid + lightbox) for past events only (tools/build_events.py).
+- index1.html: noindex clone of index.html; gradient + readable-text overrides live only in `<style id="index1-gradient">` in its head. No other file changed. Not linked from navigation.
+
+## Nov 16 – footer + social
+- Footer is generated by `python3 tools/apply_footer.py` (all pages + tools/templates/footer.html; idempotent). Columns: brand+social | Company | Quick Links (listing pages only: Products, Services, Solutions, Industries, Resources) | Address. No product/service/solution detail links.
+- Social: Facebook nebulae.io, X nebulae_io, Instagram system_level_solutions, LinkedIn showcase/nebulae-io (footer, contact "Follow Us", JSON-LD sameAs on index pages). YouTube icon removed from contact (no URL given).
+
+## Nov 17 – TEMP build with team product images (pending approval)
+- Team images (29 webp, OneDrive zip) applied by tools/apply_team_images.py → assets/images/products/<slug>-N.webp, then build_pages.py + apply_footer.py. Diagram/pinout/application images kept after the new photos. Old jpgs left in folder. No Zigbee/other new products: MG21→nln111p, MG24→nln811p.
+
+## Nov 17 – approved team images + home refresh
+- Team product images now in final (see section above). Re-run order after data changes: build_pages.py → apply_footer.py → build_events.py (if events) → apply_home_updates.py → build_index_new.py.
+- Home (index.html + index1.html): Protocol Comparison "Our Products" row is generated from tools/products_index.json (LoRa 14, Wi-SUN 6, Zigbee 2, Wi-Fi 1, GSM 2 gateways, BLE → the 2 Zigbee/Thread/BLE5 combo modules; links no longer force type=module). New #events section between Updates and Case Studies, generated from tools/events_data.json (upcoming first, then latest past, max 3). CSS `.hm-ev-*` in nebulae-fixes.css.
+- Still stale/unverified: "What's New at Nebulae" news cards on home (dated 2025, e.g. Wi-SUN FAN 1.1 Gen-3 claim) – ask owner.
+
+## Nov 17 (late) – contact form v3 + index1 fix
+- Contact: Subject is now a plain text field, auto-filled from the "I am interested in" button (editable; typing stops auto-fill). Detail fields follow the active button (curKey in nebulae-forms.js).
+- `#ctDetails` shows subject-specific fields (data-show keys quote/sample/solution/custom/meeting/support/partner) – logic: nebulae-forms.js `keyFor/syncDetails`; validation per key; payload adds {{details}}, {{timeline}}, {{solution}}, {{product}}.
+- Customer auto-reply: set TEMPLATES.autoreply in nebulae-forms.js (templates in tools/EMAILJS_TEMPLATES.md). Off while ''.
+- index1.html: removed global white `.nbl-section-desc` override (it whitened light sections).
+- Case Studies: case-studies.html built by tools/build_case_studies.py from tools/case_studies_data.json (images assets/images/case-studies/). Menu: About Us → Case Studies (index.html source → apply_index_header.py), footer Company column, sitemap, 404 search. PDFs go in assets/docs/case-studies/<slug>.pdf (names in README.txt there) — PENDING from user.
+
+## Nov 19 batch
+- Menu overhaul in index.html header (propagate: apply_index_header.py): rail icons removed, unique protocol icons, Data Connector = RS485 To LTE + 4 "Coming Soon" cards, Solutions +Energy Management column (links to contact inquiry; no page yet), icons on all column titles, Services menu per client layout (+NMS under Cloud), View All Industries link.
+- services/nms.html generated by tools/build_nms.py (DRAFT copy, cloned from LMS page). Run after apply_index_header.py.
+- Product detail: no qty, no datasheet button, no cert badges, Share button uses navigator.share(). Listing: no specs. NLN500a=Module; NLN500b "<= 10 km".
+- Service pages: sv-tech-strip + cert timeline column removed.
+- Home hero: tools/apply_hero_logos.py (logo cards link to products.html?proto=..., stats single row, CSS appended to nebulae-page.css).
+
+## Nov 19 batch 2
+- NEW product NLG0192 (RS485 Modbus to 4G gateway) from PDF: tools/products/nlg0192.json, image assets/images/products/nlg0192-1.webp (from PDF), PDF at assets/docs/NLG0192_Brochure.pdf. type_key=concentrator (listed under Concentrator filter). Menu "RS485 To LTE" -> products/nlg0192.html.
+- Home: industries section = all 13 (tools/apply_home_industries.py, copies icon+title+desc from industries.html), 6 per row, no Explore/View-all; hero tech cards = clickable icon cards (tools/apply_hero_logos.py then tools/apply_hero_icons.py; icons = Products-menu protocol icons).
+- Icons: tools/apply_industry_icons.py gives each industry one unique icon on industries.html; tools/apply_menu_icons.py aligns menu column icons with the same concepts elsewhere.
+- Menu: prod rail 185px; CLOSE_GRACE 180ms + longer easing (nebulae-nav.js/css). Blog card image is a link (build_blog.py).
+- Mobile CTA fix (nebulae-page.css end). Share button (navigator.share) on solutions/services/industries/blog/event/case pages: appended to nebulae-float.js (window.nblShare).
+- tools/apply_solution_hardware.py: "Nebulae Hardware for This Solution" photo strip on 5 solution pages (run after build_pages).
+- Laptop-scaling stylesheet assets/css/nebulae-scale.css (media 992-1500px wide AND <=820px tall). Linked on every page by apply_shared_assets.py (USE_SCALE_CSS). To drop: set False and remove the <link> lines.
+- Pipeline order: apply_menu_icons, apply_index_header, build_nms, build_pages, build_blog, apply_footer, build_case_studies, build_index_new, apply_hero_logos, apply_hero_icons, apply_home_industries, apply_solution_hardware, apply_shared_assets.
+
+## Nov 20
+- solutions/energy-management.html from SunSights PDF via tools/build_energy_management.py (no logo/contact used; images em-*.webp from PDF). Listing card/pill + sitemap: tools/apply_solutions_listing_em.py. Menu items now link to it. Run build_energy_management.py before apply_footer.py.
+- pl-card__tags removed from listing (build_pages.py). NLN500b: badge "LoRaWAN Module", proto_label "LoRa" (Sigfox still mentioned in specs/overview text).
+- Share pill colour fix (nebulae-fixes.css).
+- NLG7644 removed (Nov 20): product json/html/images/docs deleted, removed from related lists, industries data/extra text (now point to NLG8600 / NLN500a), home announcement -> NLG0192. tools/build_solutions.py accepts ONLY_DIR=industries to rebuild just the industry pages.
+- amr-water new images: WAITING for the files "Water Meter.webp" and "Water Meter (1).webp" (only a screenshot was received).
+- amr-water gallery = amr-water-1/2.webp (team files Nov 20); old amr-water-*.jpg still on disk (used by solutions pages).
+
+## Nov 23 (menu icon set + gas images, confirmed)
+- Team icon set in assets/images/menu/*.webp used for menu column titles + protocol logos on Products-menu cards (tools/apply_menu_icons.py rewritten to inject <img>). Gas AMR gallery: amr-gas-magnetic/inductive.webp first.
+
+## Nov 23 fixes: menu logo size, gas AMR gallery (inductive first, 3 images), uploaded icons also on home hero + industries cards (apply_hero_icons / apply_industry_icons). Large-logo spots (tech slider, related cards) still use SupportedTech logos (team icons are only 60px). PENDING: NM0442-P webp not received.

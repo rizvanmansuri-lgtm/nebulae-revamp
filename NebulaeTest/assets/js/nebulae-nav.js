@@ -107,6 +107,14 @@
       var navBottom = getNavBottom();
       /* Panel top is 0 — the overlay div itself starts at navBottom */
       if (panel) panel.style.top = "0px";
+      /* Single-column dropdown: align under its button instead of centred full-width */
+      if (panel && panel.classList.contains("atl-mega__panel--narrow")) {
+        var btn = item.querySelector(".atl-nav__link");
+        if (btn) {
+          var r = btn.getBoundingClientRect(), pw = panel.offsetWidth || 260;
+          panel.style.left = Math.max(8, Math.min(r.left + r.width / 2 - pw / 2, window.innerWidth - pw - 8)) + "px";
+        }
+      }
       /* Move the overlay div to START at the header bottom — this ensures
          the header area is physically outside the overlay so it stays
          fully clickable and visible while the mega menu is open */
@@ -133,7 +141,7 @@
        before the menu closes. 180ms feels natural — not snappy,
        not laggy. Matches the CSS close transition (0.18s).
     ────────────────────────────────────────────────────────────── */
-    var CLOSE_GRACE = 0;
+    var CLOSE_GRACE = 180;
 
     /* Helper: is point (x,y) inside an element's bounding box? */
     function inRect(el, x, y) {

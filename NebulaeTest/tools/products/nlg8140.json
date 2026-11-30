@@ -20,9 +20,9 @@
  ],
  "gallery": [
   {
-   "file": "nlg8140.jpg",
-   "alt": "NLG8140 handheld LoRaWAN gateway with antenna",
-   "label": "Gateway view"
+   "file": "nlg8140-1.webp",
+   "alt": "NLG8140 handheld LoRaWAN gateway with external antenna",
+   "label": "Handheld view"
   }
  ],
  "quick": [
@@ -286,7 +286,6 @@
   }
  ],
  "related": [
-  "nlg7644",
   "nm0821i"
  ],
  "primary_doc": "./assets/docs/NLG8140_Brochure.pdf"
