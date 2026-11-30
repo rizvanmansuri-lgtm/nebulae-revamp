@@ -127,3 +127,6 @@ th[style*="06b6d4"]{color:#0e7490!important}
 .sl-hw-card__img img{position:absolute;inset:0;width:100%;height:100%;padding:.6rem;object-fit:contain}
 .sl-jump-pill.nbl-share-btn{color:rgba(255,255,255,.65);font-size:.76rem;font-weight:600;padding:.38rem .95rem;border-radius:100px}
 .sl-jump-pill.nbl-share-btn:hover{color:#fff}
+
+/* Uploaded icon set inside icon tiles (industries listing / home) */
+.pg-ind-card__icon img,.nbl-ind-card__icon img{width:34px !important;height:34px !important;padding:0 !important;border:0 !important;border-radius:0 !important;background:none !important;box-shadow:none !important;object-fit:contain;display:block;max-width:none}

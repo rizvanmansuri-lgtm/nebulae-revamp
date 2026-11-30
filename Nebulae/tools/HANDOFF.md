@@ -316,3 +316,5 @@ Merged the user's doc-products.html, doc-detail.html, doc-products.css, doc-prod
 
 ## Nov 23 (menu icon set + gas images, confirmed)
 - Team icon set in assets/images/menu/*.webp used for menu column titles + protocol logos on Products-menu cards (tools/apply_menu_icons.py rewritten to inject <img>). Gas AMR gallery: amr-gas-magnetic/inductive.webp first.
+
+## Nov 23 fixes: menu logo size, gas AMR gallery (inductive first, 3 images), uploaded icons also on home hero + industries cards (apply_hero_icons / apply_industry_icons). Large-logo spots (tech slider, related cards) still use SupportedTech logos (team icons are only 60px). PENDING: NM0442-P webp not received.

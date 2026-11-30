@@ -19,10 +19,13 @@ I={
 'iot-in-defence':'<path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/>',
 'iot-logistics':'<path d="M21 8 12 3 3 8v8l9 5 9-5V8z"/><path d="m3 8 9 5 9-5M12 13v8"/>',
 }
+TEAM={'smart-city-solutions':'smart-city','smart-agriculture':'agriculture-energy','industrial-iot':'industrial-automotive','iot-healthcare':'health-care','iot-in-defence':'defence'}
 p=ROOT+'/industries.html'; s=open(p,encoding='utf-8').read(); n=0
 def rep(m):
     global n; slug=m.group(2)
     if slug not in I: return m.group(0)
-    n+=1; return f'{m.group(1)}<svg {S}>{I[slug]}</svg></div>'
-s=re.sub(r'(<a href="industries/([a-z-]+)\.html" class="pg-ind-card">\s*<div class="pg-ind-card__icon" style="[^"]*">)<svg.*?</svg></div>',rep,s,flags=re.S)
+    n+=1
+    if slug in TEAM: return f'{m.group(1)}<img src="assets/images/menu/{TEAM[slug]}.webp" alt="" width="30" height="30" decoding="async"></div>'
+    return f'{m.group(1)}<svg {S}>{I[slug]}</svg></div>'
+s=re.sub(r'(<a href="industries/([a-z-]+)\.html" class="pg-ind-card">\s*<div class="pg-ind-card__icon" style="[^"]*">)(?:<svg.*?</svg>|<img[^>]*>)</div>',rep,s,flags=re.S)
 open(p,'w',encoding='utf-8').write(s); print('industries.html icons set:',n)

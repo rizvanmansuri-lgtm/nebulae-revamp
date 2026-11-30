@@ -20,34 +20,19 @@
  ],
  "gallery": [
   {
-   "file": "amr-gas-magnetic.webp",
-   "alt": "Gas meter AMR device — magnetic version",
-   "label": "Magnetic AMR"
-  },
-  {
    "file": "amr-gas-inductive.webp",
    "alt": "Gas meter AMR device — inductive version",
    "label": "Inductive AMR"
   },
   {
+   "file": "amr-gas-magnetic.webp",
+   "alt": "Gas meter AMR device — magnetic version",
+   "label": "Magnetic AMR"
+  },
+  {
    "file": "amr-gas-device.jpg",
    "alt": "Nebulae Gas Meter AMR device with its pulse sensor cable",
    "label": "AMR device"
-  },
-  {
-   "file": "amr-gas-meter-illustration.jpg",
-   "alt": "Illustration of the AMR device mounted on a diaphragm gas meter",
-   "label": "On a gas meter"
-  },
-  {
-   "file": "amr-gas-device-2.jpg",
-   "alt": "Nebulae Gas Meter AMR device, alternate view",
-   "label": "Alternate view"
-  },
-  {
-   "file": "amr-gas-meter.jpg",
-   "alt": "Diaphragm gas meter that the AMR device retrofits onto",
-   "label": "Gas meter"
   }
  ],
  "quick": [
