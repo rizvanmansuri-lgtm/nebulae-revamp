@@ -10,8 +10,8 @@ for m in re.finditer(r'proto=(\w+)[^>]*class="atl-prod-card[^"]*">\s*<span class
     ico.setdefault(m.group(1),m.group(2))
 LOGO={'lora':'lora','wisun':'wi-sun','zigbee':'zigbee','wifi':'wifi','gsm':'lte'}
 for k,v in LOGO.items(): ico[k]=f'<img src="./assets/images/menu/{v}.webp" alt="" width="32" height="32" decoding="async">'
-ico['ble']='<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="atl-ico-stroke"><path d="m6.5 6.5 11 11L12 23V1l5.5 5.5-11 11"/></svg>'
-pat=re.compile(r'(<a class="nbl-mini-card nbl-mini-card--(\w+)"[^>]*>)(?:<span class="nbl-mini-card__logo">.*?</span>|<div class="nbl-mini-card__icon">.*?</div>)',re.S)
+ico['ble']=('<img src="./assets/images/menu/ble.webp" alt="" width="32" height="32" decoding="async">' if os.path.exists(ROOT+'/assets/images/menu/ble.webp') else '<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="atl-ico-stroke"><path d="m6.5 6.5 11 11L12 23V1l5.5 5.5-11 11"/></svg>')
+pat=re.compile(r'(<(?:a|div) class="nbl-mini-card nbl-mini-card--(\w+)"[^>]*>)(?:<span class="nbl-mini-card__logo">.*?</span>|<div class="nbl-mini-card__icon">.*?</div>)',re.S)
 def rep(m):
     svg=ico.get(m.group(2))
     if not svg: return m.group(0)

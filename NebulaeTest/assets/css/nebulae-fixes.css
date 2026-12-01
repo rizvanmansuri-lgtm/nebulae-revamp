@@ -130,3 +130,5 @@ th[style*="06b6d4"]{color:#0e7490!important}
 
 /* Uploaded icon set inside icon tiles (industries listing / home) */
 .pg-ind-card__icon img,.nbl-ind-card__icon img{width:34px !important;height:34px !important;padding:0 !important;border:0 !important;border-radius:0 !important;background:none !important;box-shadow:none !important;object-fit:contain;display:block;max-width:none}
+
+.nbl-mini-card--static{cursor:default;pointer-events:none;}

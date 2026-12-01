@@ -191,7 +191,7 @@ A(ind('farm-animal-management', 'Farm Animal Management', crumb='Farm & Animal M
  eyebrow='Industry · Livestock', h1='Farm Animal Management IoT',
  lead='Small, low-power radio modules and long-range gateways for tracking and monitoring animals across farms and grazing land.',
  pills=[('overview', 'Overview'), ('products', 'Products'), ('usecases', 'Where it fits')],
- overview=dict(img='p:otag433-module.jpg', alt='OTAG-433 MHz module', stats=[('26.68 × 16 mm', 'NLN500b module'), ('434 MHz', 'OTAG module'), ('LoRaWAN', 'Long range')],
+ overview=dict(img='p:otag433-n1.webp', alt='OTAG-433 MHz module', stats=[('26.68 × 16 mm', 'NLN500b module'), ('434 MHz', 'OTAG module'), ('LoRaWAN', 'Long range')],
   tag='Livestock', title='Small Radios for Animal-Worn Devices',
   desc=['Collars and ear tags need small, low-power radios. The NLN500b is Nebulae\'s smallest LoRaWAN / Sigfox module, and the OTAG-433 is a low-cost 434 MHz proprietary-protocol module.',
         'Gateways collect tag data at the farm, and the RS-class 4G gateways link remote sheds and pastures.'],

@@ -20,19 +20,24 @@
  ],
  "gallery": [
   {
-   "file": "nm0821i-board.jpg",
-   "alt": "NM0821-I LoRa concentrator board with two SMA antenna connectors, GPS module and 40-pin header",
+   "file": "nm0821i-n1.webp",
+   "alt": "NM0821-I LoRa concentrator board",
    "label": "Board view"
+  },
+  {
+   "file": "nm0821i-n2.webp",
+   "alt": "NM0821-I LoRa concentrator board with antenna connectors",
+   "label": "Board with antennas"
+  },
+  {
+   "file": "nm0821i-n3.webp",
+   "alt": "NM0821-I LoRa concentrator block diagram",
+   "label": "Block diagram"
   },
   {
    "file": "nm0821i-annotated.jpg",
    "alt": "NM0821-I concentrator board with its main components labelled",
    "label": "Labelled board"
-  },
-  {
-   "file": "nm0821i-block-diagram.png",
-   "alt": "NM0821-I block diagram showing SX1303, SX1250 radios, GPS, temperature sensor and power rails",
-   "label": "Block diagram"
   }
  ],
  "quick": [

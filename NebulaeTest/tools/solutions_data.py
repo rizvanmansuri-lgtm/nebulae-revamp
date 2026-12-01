@@ -105,7 +105,7 @@ PAGES.append(dict(
  eyebrow='Smart Metering · Water', h1='Smart Water Meter',
  lead='A LoRa-based smart water meter, a retrofit AMR device, LoRaWAN gateways and a Head End System — giving utilities and municipalities accurate, real-time consumption data without manual reading.',
  pills=[('overview', 'Overview'), ('gallery', 'Ecosystem'), ('specs', 'Specifications'), ('architecture', 'Architecture'), ('benefits', 'Advantages')],
- overview=dict(img='pravah-cover.jpg', alt='Nebulae Pravah 15 smart water meter', stats=[('DN15 / DN20', 'Bore sizes'), ('Class 2', 'Accuracy'), ('5 yr', 'Battery (10 yr optional)')],
+ overview=dict(img='water-meter.webp', alt='Nebulae Pravah 15 smart water meter', stats=[('DN15 / DN20', 'Bore sizes'), ('Class 2', 'Accuracy'), ('5 yr', 'Battery (10 yr optional)')],
   tag='ISO 4064 · LoRa · AMR', title='Nebulae Pravah 15 Smart Water Meter',
   desc=['The LoRa-based smart water meter turns traditional metering into a connected, data-driven system for smart-city infrastructure. Low-power, long-range LoRa communication carries readings across wide urban and rural areas while the meter runs for years on a single battery.',
         'It reports to a centralised Head End System, which feeds dashboards, billing and the consumer mobile app.'],

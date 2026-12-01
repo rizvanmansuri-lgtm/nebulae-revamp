@@ -20,9 +20,19 @@
  ],
  "gallery": [
   {
-   "file": "nm0824i-card.jpg",
-   "alt": "NM0824-I mini PCIe LoRa concentrator card showing the FCC certified mark and U.FL connectors",
+   "file": "nm0824i-n1.webp",
+   "alt": "NM0824-I Mini PCIe LoRa concentrator card",
    "label": "Card view"
+  },
+  {
+   "file": "nm0824i-n2.webp",
+   "alt": "NM0824-I Mini PCIe LoRa concentrator card, component side",
+   "label": "Card, component side"
+  },
+  {
+   "file": "nm0824i-n3.webp",
+   "alt": "NM0824-I Mini PCIe LoRa concentrator architecture",
+   "label": "Architecture"
   },
   {
    "file": "nm0824i-annotated.jpg",

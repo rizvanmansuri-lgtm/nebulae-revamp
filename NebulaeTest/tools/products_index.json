@@ -8,7 +8,7 @@
   "type_label": "Filter",
   "proto_key": "lora",
   "proto_label": "863–870 MHz ISM",
-  "image": "assets/images/products/afl0001-filter.jpg",
+  "image": "assets/images/products/afl0001-n1.webp",
   "tagline": "IP67 band pass filter for 865/868 MHz ISM applications — 1.0 dB insertion loss, 30 W, N-type."
  },
  {
@@ -20,7 +20,7 @@
   "type_label": "Filter",
   "proto_key": "lora",
   "proto_label": "865–867 MHz IN ISM",
-  "image": "assets/images/products/afl0003-filter.jpg",
+  "image": "assets/images/products/afl0003-n1.webp",
   "tagline": "IP67 band pass filter for the 865 MHz Indian ISM band — 865–867 MHz pass band, N-type, 630 g."
  },
  {
@@ -44,7 +44,7 @@
   "type_label": "AMR NIC Card",
   "proto_key": "other",
   "proto_label": "Sub-GHz RF · 865–867 MHz",
-  "image": "assets/images/products/amr-nic-board.jpg",
+  "image": "assets/images/products/amr-nic-n1.webp",
   "tagline": "Sub-GHz RF NIC card with external antenna and meter interface connector for energy-meter AMR."
  },
  {
@@ -272,7 +272,7 @@
   "type_label": "Module",
   "proto_key": "wifi",
   "proto_label": "Wi-Fi 802.11 b/g/n",
-  "image": "assets/images/products/nm0442p-module.jpg",
+  "image": "assets/images/products/nm0442p-n1.webp",
   "tagline": "2.4 GHz 802.11 b/g/n Wi-Fi module with Xtensa LX6 processor, up to 150 Mbps and -40 to +105 °C operation."
  },
  {
@@ -284,7 +284,7 @@
   "type_label": "Concentrator",
   "proto_key": "lora",
   "proto_label": "LoRa / LoRaWAN",
-  "image": "assets/images/products/nm0821i-board.jpg",
+  "image": "assets/images/products/nm0821i-n1.webp",
   "tagline": "SX1303 based LoRa concentrator board with 2 × SX1250, GPS and a Raspberry Pi 40-pin compatible header."
  },
  {
@@ -296,7 +296,7 @@
   "type_label": "Concentrator",
   "proto_key": "lora",
   "proto_label": "LoRa / LoRaWAN",
-  "image": "assets/images/products/nm0824i-card.jpg",
+  "image": "assets/images/products/nm0824i-n1.webp",
   "tagline": "SX1302 based mini PCIe LoRa concentrator card — 2 × SX1250 + SX1261, 915 MHz, FCC ID 2A093-NM0824-I."
  },
  {
@@ -308,7 +308,7 @@
   "type_label": "Module",
   "proto_key": "other",
   "proto_label": "434 MHz Proprietary",
-  "image": "assets/images/products/otag433-module.jpg",
+  "image": "assets/images/products/otag433-n1.webp",
   "tagline": "Low-cost 434 MHz proprietary-protocol module on the EZR32HG220 (Cortex-M0+) with up to -133 dBm sensitivity."
  },
  {
